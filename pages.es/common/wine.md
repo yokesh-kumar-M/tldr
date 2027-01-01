@@ -1,6 +1,7 @@
 # wine
 
 > Ejecuta programas de Windows en sistemas basados en Unix.
+> Vea también: `wineboot`, `winecfg`, `winepath`, `wineserver`, `winetricks`.
 > Más información: <https://gitlab.winehq.org/wine/wine/-/wikis/Commands>.
 
 - Ejecuta un programa específico dentro del ambiente `wine`:
